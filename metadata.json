@@ -1,0 +1,6 @@
+{
+  "name": "Country Info & Currency Rates",
+  "description": "Look up country dial codes, local time, flags, official languages, live USD exchange rates, and save favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
